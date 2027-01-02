@@ -1,6 +1,6 @@
 pkgname = fastfetch
 appname = fastfetch
-pkgver = 2.73.1
+pkgver = 2.74.0
 pkgrel = 1
 os = openwrt
 pica = 0.4.4
